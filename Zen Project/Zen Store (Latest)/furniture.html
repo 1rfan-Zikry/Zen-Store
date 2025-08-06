@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furniture - ZeN</title>
+  <link rel="stylesheet" href="style-furniture.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">← Back to Home</a>
+  </header>
+  <main>
+    <h1>Furniture</h1>
+    <div class="products">
+      <div class="product">
+        <img src="./Img/Sofa.png" alt="Sofa">
+        <h3>Blue Sofa</h3>
+        <p>RM499</p>
+        <button onclick="addToCart('Blue Sofa', 499, './Img/Sofa.png')">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="./Img/Chair.png" alt="Chair">
+        <h3>Comfort Chair</h3>
+        <p>RM199</p>
+        <button onclick="addToCart('Comfort Chair', 199, './Img/Chair.png')">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function addToCart(name, price, image) {
+      const product = { name, price, image };
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      cart.push(product);
+      localStorage.setItem('cart', JSON.stringify(cart));
+      alert(`${name} added to cart!`);
+    }
+  </script>
+  <script src="app.js"></script>
+
+</body>
+</html>

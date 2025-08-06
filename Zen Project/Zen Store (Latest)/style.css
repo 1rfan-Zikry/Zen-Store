@@ -1,0 +1,286 @@
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 5%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.logo img {
+  width: 90px;
+}
+
+.search-bar {
+  flex: 0.5;
+  margin: 0 1rem;
+  display: flex;
+  align-items: center;
+  background: #f0f0f0;
+  border-radius: 15px;
+  padding: 0.5rem 0.5rem;
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  outline: none;
+  flex: 1;
+}
+
+.search-bar i {
+  color: #999;
+}
+
+/* Nav */
+.nav-links,
+.secondary-nav {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  color: #666;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #000;
+  color: #000;
+}
+
+.secondary-nav a i {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Category Tabs */
+.category-tabs {
+  padding: 1rem 5%;
+  background: #f8f8f8;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.category-tabs ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  font-size: 0.95rem;
+}
+
+.category-tabs a {
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  gap: 2rem;
+  padding: 3rem 5%;
+  background: #fff;
+  align-items: center;
+}
+
+.decor-image {
+  max-width: 100%;
+}
+
+.hero-text {
+  background: black;
+  color: white;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.hero-text span {
+  color: #ffdd57;
+}
+
+/* Showcase */
+.showcase {
+  padding: 2rem 5%;
+  background: #333;
+  color: white;
+  text-align: center;
+}
+
+.showcase p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.showcase .items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* ===================== Additional Styles ===================== */
+
+/* Page Title */
+.page-title {
+  font-size: 2rem;
+  margin: 2rem 0 1rem;
+  color: #222;
+  text-align: center;
+}
+
+/* Card Grid (Furniture, Kitchenware, Entertainment) */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card img {
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.card-desc {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Profile Page */
+.profile-info {
+  max-width: 500px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.profile-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.profile-info p {
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+/* Orders / Cart Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+.table thead {
+  background: #f0f0f0;
+}
+
+.table th,
+.table td {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.table th {
+  font-weight: 600;
+}
+
+.table td img {
+  width: 60px;
+}
+
+/* Buttons */
+.button {
+  background: #222;
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background: #000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-bar {
+    display: none;
+  }
+
+  .nav-links,
+  .secondary-nav {
+    gap: 1rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-info {
+    width: 90%;
+  }
+
+  .table td img {
+    width: 40px;
+  }
+}

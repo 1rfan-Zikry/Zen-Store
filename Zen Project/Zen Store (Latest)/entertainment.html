@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Entertainment - ZeN</title>
+  <link rel="stylesheet" href="style-furniture.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html">← Back to Home</a>
+  </header>
+  <main>
+   <h1>Entertainment</h1>
+    <div class="products">
+      <div class="product">
+        <img src="./Img/steamdeck.png" alt="Steamdeck">
+        <h3>Steam Deck</h3>
+        <p>RM3,358.00</p>
+        <button onclick="addToCart('Steam Deck', 3358, './Img/steamdeck.png')">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="./Img/ultrawide.png" alt="Monitor">
+        <h3> ASUS ROG Ultrawide Monitor</h3>
+        <p>RM4,485.00</p>
+        <button onclick="addToCart('ASUS ROG Ultrawide Monitor', 4485, './Img/ultrawide.png')">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function addToCart(name, price, image) {
+      const product = { name, price, image };
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      cart.push(product);
+      localStorage.setItem('cart', JSON.stringify(cart));
+      alert(`${name} added to cart!`);
+    }
+  </script>
+  <script src="app.js"></script>
+
+</body>
+</html>
+ 

@@ -1,0 +1,126 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 50px;
+}
+
+nav .nav-links,
+.secondary-nav {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  padding: 0;
+}
+
+nav a,
+.secondary-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.secondary-nav .active {
+  color: #1a73e8;
+}
+
+main {
+  padding: 2rem 5%;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background-color: #f0f0f0;
+  font-weight: 600;
+}
+
+.cart-summary {
+  text-align: right;
+  margin-bottom: 2rem;
+}
+
+#buy-now-btn {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#buy-now-btn:hover {
+  background-color: #145ac3;
+}
+
+.payment-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-form h3 {
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.payment-form input {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.payment-form button {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.payment-form button:hover {
+  background-color: #0f5ac0;
+}

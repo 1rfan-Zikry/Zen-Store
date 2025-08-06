@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Orders - ZeN</title>
+  <link rel="stylesheet" href="style-orders.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+</head>
+<body>
+
+<header class="orders-header">
+  <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+  <h1>Your Orders</h1>
+</header>
+
+<main class="orders-container">
+  <p class="order-note">Track your recent orders and deliveries.</p>
+
+  <!-- Order Card -->
+  <div class="order-card">
+    <div class="order-header">
+      <span><i class="fas fa-store"></i> Abdul Store</span>
+      <span class="badge">Preferred</span>
+    </div>
+
+    <div class="order-item">
+      <img src="Img/Footstool.png" alt="Footstool">
+      <div class="item-details">
+        <h3>Footstool</h3>
+        <p class="variation">Variation: Gray</p>
+        <div class="price-section">
+          <span class="old-price">RM59.97</span>
+          <span class="new-price">RM33.60</span>
+        </div>
+        <div class="quantity">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Another Order -->
+  <div class="order-card">
+    <div class="order-header">
+      <span><i class="fas fa-store"></i> AhmedTech Global</span>
+      <span class="badge">Bundle</span>
+    </div>
+
+    <div class="order-item">
+      <img src="Img/steamdeck.png" alt="Steamdeck">
+      <div class="item-details">
+        <h3>Steam Deck</h3>
+        <p class="variation">Variation: OLED - Black</p>
+        <div class="price-section">
+          <span class="old-price">RM4,450.00</span>
+          <span class="new-price">RM3,358.00</span>
+        </div>
+        <div class="quantity">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+        </div>
+        <p class="flash-sale">⚡ Flash Sale starts at 09:00:00</p>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+</body>
+</html>

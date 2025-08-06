@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kitchenware - ZeN</title>
+  <link rel="stylesheet" href="style-furniture.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html">← Back to Home</a>
+  </header>
+  <main>
+    <h1>Kitchenware</h1>
+    <div class="products">
+      <div class="product">
+        <img src="./Img/Thermomix.png" alt="Thermomix">
+        <h3>Thermomix</h3>
+        <p>RM7,488.00</p>
+        <button onclick="addToCart('Thermomix', 7488, './Img/Thermomix.png')">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="./Img/damascus.png" alt="Knife">
+        <h3>Damascus Knife</h3>
+        <p>$1,057.00</p>
+        <button onclick="addToCart('Damascus Knife', 1057, './Img/damascus.png')">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function addToCart(name, price, image) {
+      const product = { name, price, image };
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      cart.push(product);
+      localStorage.setItem('cart', JSON.stringify(cart));
+      alert(`${name} added to cart!`);
+    }
+  </script>
+  <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f6f6;
+  color: #333;
+}
+
+.orders-header {
+  background-color: #fff;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.orders-header h1 {
+  margin: 0.5rem 0 0;
+  font-size: 1.8rem;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #1a73e8;
+  font-weight: bold;
+}
+
+.orders-container {
+  padding: 2rem;
+}
+
+.order-note {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+.order-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff5f5;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.badge {
+  background-color: #ff5722;
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.order-item {
+  display: flex;
+  padding: 1rem;
+  border-top: 1px solid #eee;
+  align-items: flex-start;
+}
+
+.order-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-right: 1rem;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-details h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.variation {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 0.25rem 0;
+}
+
+.price-section {
+  margin: 0.5rem 0;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 0.5rem;
+}
+
+.new-price {
+  color: #e53935;
+  font-weight: bold;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.quantity button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ccc;
+  background-color: #f0f0f0;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.quantity input {
+  width: 40px;
+  text-align: center;
+  margin: 0 0.5rem;
+  border: 1px solid #ccc;
+  height: 30px;
+  border-radius: 4px;
+}
+
+.flash-sale {
+  margin-top: 0.5rem;
+  color: #e53935;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
